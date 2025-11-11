@@ -9,26 +9,47 @@
 
 ## 🚀 About Me
 
-I am a young **software developer** and **product designer** passionate about leveraging technology to develop innovative solutions. I enjoy building projects that solve real-world problems and create meaningful user experiences.
+I'm a **software developer**, **designer**, and **entrepreneur** passionate about building technology that solves real problems for real people. I'm a Level 200 Information Technology student at the **University of Ghana** and the founder of **Radiiant Software Labs**, a SaaS company focused on tools for African businesses.
 
-- 🔭 Currently working on multiple projects including **cend-rider**, **course-allocation-system**, and more
-- 🌱 Constantly learning and exploring new technologies
-- 💡 Interested in full-stack development, design, and creating impactful digital products
-- 📫 Open to collaboration and exciting opportunities
+I specialize in building practical systems, automation tools, AI integrations, and user-centered digital products. I enjoy working across both engineering and design, from backend APIs to clean interfaces.
 
-## 🛠️ Tech Stack
+### � What I'm Building
+
+At **Radiiant**, I work on microservices, internal tools, and real client projects such as:
+- 📊 Invoicing systems & CRM modules
+- 🤖 AI assistants & automation workflows
+- 🚀 Onboarding systems for SMBs
+- 🎙️ **Zaya** - a voice AI facilitator powered by Deepgram and Twilio
+
+I'm constantly learning, refining my craft, and building systems that merge engineering, design, and automation. I love collaborating, contributing to impactful projects, and exploring ideas that can scale across Africa and beyond.
+
+## 🛠️ Tech Stack & Skills
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+
+### Frameworks & Libraries
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 
 ### Tools & Technologies
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![Webflow](https://img.shields.io/badge/Webflow-4353FF?style=flat&logo=webflow&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat&logo=twilio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
 
 ## 📊 GitHub Stats
@@ -44,40 +65,77 @@ I am a young **software developer** and **product designer** passionate about le
 ## 🔥 Recent Activity
 
 - 🚀 **582 contributions** in the last year
-- 💻 Active development on **cend-rider**, **course-allocation-system**, **adjoa-tee-booking**
-- 🌟 Contributing to **prosupportservices/prosupport** and other projects
-- 📦 15 public repositories and growing
+- � Building **Radiiant Software Labs** - SaaS tools for African businesses
+- �💻 Active development on microservices, AI products, and client projects
+- 🌟 Contributing to **prosupportservices/prosupport** and other open-source projects
+- 📦 15+ public repositories and growing
 
-## 🎯 Featured Projects
+## 🎯 Notable Projects
 
-### [cend-rider](https://github.com/mckenzie-81/cend-rider)
-Currently my most active project with ongoing development
+### 🏢 Radiiant Software Labs
+**Microservices & SaaS Platform** for African businesses
+- Authentication service, invoicing system, SMS gateway
+- POS integrations, CRM modules, REST APIs
+- Client onboarding workflows and automation tools
 
-### [course-allocation-system](https://github.com/mckenzie-81/course-allocation-system)
-A Java-based system for managing course allocations
+### 🎙️ [Zaya AI](https://github.com/mckenzie-81/radiiant)
+**Voice AI Facilitator** powered by Deepgram and Twilio
+- Voice assistant with automation capabilities
+- AI-powered customer interaction system
 
-### [adjoa-tee-booking](https://github.com/mckenzie-81/adjoa-tee-booking)
-TypeScript booking system application
+### 🚗 [Cend Rider](https://github.com/mckenzie-81/cend-rider)
+**Ride-hailing workflow prototype**
+- Full-stack ride management system
+- Real-time tracking and booking features
 
-### [Christiana-bot](https://github.com/mckenzie-81/Christiana-bot)
-Python-based bot project
+### 🎓 [Course Allocation System](https://github.com/mckenzie-81/course-allocation-system)
+**Java-based course management system**
+- Automated course allocation for students
+- Academic scheduling and optimization
 
-### [pentagonwifi-connect](https://github.com/mckenzie-81/pentagonwifi-connect)
-TypeScript utility for WiFi connectivity
+### 🧳 LugEase
+**Luggage management service**
+- Smart luggage tracking and handling
+- Service-oriented architecture
 
-## 🤝 Let's Connect!
+### 📶 [Pentagon WiFi Connect](https://github.com/mckenzie-81/pentagonwifi-connect)
+**TypeScript connectivity utility**
+- Network authentication and management
+- Automated WiFi connection handling
 
-I'm always open to interesting conversations and collaboration opportunities. Feel free to reach out!
+### 🤖 [Christiana Bot](https://github.com/mckenzie-81/Christiana-bot)
+**Python-based automation bot**
+- Task automation and workflow optimization
+
+### 🌐 Client Projects
+- **ROC International** - Corporate website
+- **Softron** - Business solutions platform
+- **Buddies Inn** - Hospitality management system
+- Various invoicing, CRM, and business tools
+
+## 🎓 Currently Learning
+
+- 📱 Flutter for cross-platform mobile development
+- ☁️ Advanced cloud architecture and microservices patterns
+- 🤖 Deep learning and advanced AI integrations
+- 🌍 Scalable solutions for emerging markets
+
+## 🤝 Let's Connect & Collaborate!
+
+I'm always open to interesting conversations, collaboration opportunities, and impactful projects. Whether you're working on something for Africa, exploring AI applications, or building meaningful tech solutions — let's connect!
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/richard-bright-asiedu-bentum-3186a1344/)
 - 🐙 [GitHub](https://github.com/mckenzie-81)
+- 📧 Open to freelance, consulting, and partnership opportunities
 
 ---
 
 <div align="center">
   
-### 💭 "Innovation distinguishes between a leader and a follower." - Steve Jobs
+### 💭 "Building technology that solves real problems for real people."
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mckenzie-81&color=brightgreen&style=flat-square)
+
+**🌍 Focused on creating impact across Africa and beyond**
 
 </div>
