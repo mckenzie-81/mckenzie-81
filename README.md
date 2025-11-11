@@ -9,7 +9,7 @@
 
 ## 🚀 About Me
 
-I'm a **software developer**, **designer**, and **entrepreneur** passionate about building technology that solves real problems for real people. I'm a Level 200 Information Technology student at the **University of Ghana** and the founder of **Radiiant Software Labs**, a SaaS company focused on tools for African businesses.
+I'm a **software developer**, **designer**, and **entrepreneur** passionate about building technology that solves real problems for real people. I'm a Level 200 Information Technology student at the **University of Ghana** and the founder of **[Radiiant Software Labs](https://radiiantsoftwarelabs.com)**, a SaaS company focused on tools for African businesses.
 
 I specialize in building practical systems, automation tools, AI integrations, and user-centered digital products. I enjoy working across both engineering and design, from backend APIs to clean interfaces.
 
@@ -72,7 +72,7 @@ I'm constantly learning, refining my craft, and building systems that merge engi
 
 ## 🎯 Notable Projects
 
-### 🏢 Radiiant Software Labs
+### 🏢 [Radiiant Software Labs](https://radiiantsoftwarelabs.com)
 **Microservices & SaaS Platform** for African businesses
 - Authentication service, invoicing system, SMS gateway
 - POS integrations, CRM modules, REST APIs
