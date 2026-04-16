@@ -1,142 +1,128 @@
-# Hi there! 👋 I'm Richard Bright Asiedu-Bentum
-
 <div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/richard-bright-asiedu-bentum-3186a1344/)
-[![GitHub followers](https://img.shields.io/github/followers/mckenzie-81?style=for-the-badge&logo=github)](https://github.com/mckenzie-81)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1a1a&height=120&section=header&animation=fadeIn" width="100%"/>
+
+# Richard Bright Asiedu-Bentum
+
+**Software Developer · Designer · Entrepreneur**
+
+*Building technology that moves Africa forward.*
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/richard-bright-asiedu-bentum-3186a1344/)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mckenzie-81)
+[![Radiiant](https://img.shields.io/badge/Radiiant_Labs-000000?style=for-the-badge&logo=safari&logoColor=white)](https://radiiantsoftwarelabs.com)
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=mckenzie-81&color=000000&style=flat-square&label=Profile+Views)
 
 </div>
 
-## 🚀 About Me
+---
 
-I'm a **software developer**, **designer**, and **entrepreneur** passionate about building technology that solves real problems for real people. I'm a Level 3
-00 Information Technology student at the **University of Ghana** and the founder of **[Radiiant Software Labs](https://radiiantsoftwarelabs.com)**, a SaaS company focused on tools for African businesses.
+## About
 
-I specialize in building practical systems, automation tools, AI integrations, and user-centered digital products. I enjoy working across both engineering and design, from backend APIs to clean interfaces.
+Level 300 IT student at the **University of Ghana** and founder of **[Radiiant Software Labs](https://radiiantsoftwarelabs.com)** — a SaaS company building tools for African businesses.
 
-### � What I'm Building
+I work across the full stack: backend APIs, microservices, AI integrations, and clean interfaces. I care deeply about things that work, things that scale, and things that actually matter to the people using them.
 
-At **Radiiant**, I work on microservices, internal tools, and real client projects such as:
-- 📊 Invoicing systems & CRM modules
-- 🤖 AI assistants & automation workflows
-- 🚀 Onboarding systems for SMBs
-- 🎙️ **Zaya** - a voice AI facilitator powered by Deepgram and Twilio
+Currently building **Zaya** — a voice AI facilitator powered by Deepgram and Twilio — alongside invoicing systems, CRM modules, and onboarding tools for SMBs across Africa.
 
-I'm constantly learning, refining my craft, and building systems that merge engineering, design, and automation. I love collaborating, contributing to impactful projects, and exploring ideas that can scale across Africa and beyond.
+---
 
-## 🛠️ Tech Stack & Skills
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-
-### Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Webflow](https://img.shields.io/badge/Webflow-4353FF?style=flat&logo=webflow&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat&logo=twilio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
-
-## 📊 GitHub Stats
+## Activity
 
 <div align="center">
-  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mckenzie-81&show_icons=true&theme=radical&hide_border=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mckenzie-81&layout=compact&theme=radical&hide_border=true)
+[![GitHub Streak](https://streak-stats.demolab.com?user=mckenzie-81&theme=dark&hide_border=true&background=00000000&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=888888&dates=888888&stroke=1a1a1a)](https://git.io/streak-stats)
+
+<br/>
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mckenzie-81&show_icons=true&theme=dark&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=888888&icon_color=ffffff&count_private=true&include_all_commits=true)](https://github.com/mckenzie-81)
+&nbsp;
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mckenzie-81&layout=compact&theme=dark&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=888888)](https://github.com/mckenzie-81)
+
+<br/>
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mckenzie-81&theme=github-compact&bg_color=000000&color=ffffff&line=ffffff&point=888888&hide_border=true)](https://github.com/mckenzie-81)
 
 </div>
 
-## 🔥 Recent Activity
+---
 
-- 🚀 **582 contributions** in the last year
-- � Building **Radiiant Software Labs** - SaaS tools for African businesses
-- �💻 Active development on microservices, AI products, and client projects
-- 🌟 Contributing to **prosupportservices/prosupport** and other open-source projects
-- 📦 15+ public repositories and growing
+## Stack
 
-## 🎯 Notable Projects
+**Languages**
 
-### 🏢 [Radiiant Software Labs](https://radiiantsoftwarelabs.com)
-**Microservices & SaaS Platform** for African businesses
-- Authentication service, invoicing system, SMS gateway
-- POS integrations, CRM modules, REST APIs
-- Client onboarding workflows and automation tools
+![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-000?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-000?style=flat-square&logo=javascript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-000?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-000?style=flat-square&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML-000?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS-000?style=flat-square&logo=css3&logoColor=white)
 
-### 🎙️ [Zaya AI](https://github.com/mckenzie-81/radiiant)
-**Voice AI Facilitator** powered by Deepgram and Twilio
-- Voice assistant with automation capabilities
-- AI-powered customer interaction system
+**Frameworks**
 
-### 🚗 [Cend Rider](https://github.com/mckenzie-81/cend-rider)
-**Ride-hailing workflow prototype**
-- Full-stack ride management system
-- Real-time tracking and booking features
+![React](https://img.shields.io/badge/React-000?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-000?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-000?style=flat-square&logo=fastapi&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-000?style=flat-square&logo=flutter&logoColor=white)
 
-### 🎓 [Course Allocation System](https://github.com/mckenzie-81/course-allocation-system)
-**Java-based course management system**
-- Automated course allocation for students
-- Academic scheduling and optimization
+**Tools**
 
-### 🧳 LugEase
-**Luggage management service**
-- Smart luggage tracking and handling
-- Service-oriented architecture
+![Git](https://img.shields.io/badge/Git-000?style=flat-square&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-000?style=flat-square&logo=figma&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-000?style=flat-square&logo=firebase&logoColor=white)
+![Twilio](https://img.shields.io/badge/Twilio-000?style=flat-square&logo=twilio&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-000?style=flat-square&logo=postman&logoColor=white)
+![Webflow](https://img.shields.io/badge/Webflow-000?style=flat-square&logo=webflow&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-000?style=flat-square&logo=mysql&logoColor=white)
 
-### 📶 [Pentagon WiFi Connect](https://github.com/mckenzie-81/pentagonwifi-connect)
-**TypeScript connectivity utility**
-- Network authentication and management
-- Automated WiFi connection handling
+---
 
-### 🤖 [Christiana Bot](https://github.com/mckenzie-81/Christiana-bot)
-**Python-based automation bot**
-- Task automation and workflow optimization
+## Selected Work
 
-### 🌐 Client Projects
-- **ROC International** - Corporate website
-- **Softron** - Business solutions platform
-- **Buddies Inn** - Hospitality management system
-- Various invoicing, CRM, and business tools
+**[Radiiant Software Labs](https://radiiantsoftwarelabs.com)**
+Microservices platform for African SMBs — authentication, invoicing, SMS gateway, POS integrations, CRM, and onboarding automation.
 
-## 🎓 Currently Learning
+**[Zaya AI](https://github.com/mckenzie-81/radiiant)**
+Voice AI facilitator. Deepgram for transcription, Twilio for telephony, built for real customer interaction workflows.
 
-- 📱 Flutter for cross-platform mobile development
-- ☁️ Advanced cloud architecture and microservices patterns
-- 🤖 Deep learning and advanced AI integrations
-- 🌍 Scalable solutions for emerging markets
+**[Cend Rider](https://github.com/mckenzie-81/cend-rider)**
+Ride-hailing workflow prototype with real-time tracking and booking.
 
-## 🤝 Let's Connect & Collaborate!
+**[Course Allocation System](https://github.com/mckenzie-81/course-allocation-system)**
+Java-based academic scheduling and automated course allocation.
 
-I'm always open to interesting conversations, collaboration opportunities, and impactful projects. Whether you're working on something for Africa, exploring AI applications, or building meaningful tech solutions — let's connect!
+**[Pentagon WiFi Connect](https://github.com/mckenzie-81/pentagonwifi-connect)**
+TypeScript utility for network authentication and automated WiFi management.
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/richard-bright-asiedu-bentum-3186a1344/)
-- 🐙 [GitHub](https://github.com/mckenzie-81)
-- 📧 Open to freelance, consulting, and partnership opportunities
+**Client Work**
+ROC International · Softron · Buddies Inn · various invoicing and CRM tools.
+
+---
+
+## Currently
+
+- Scaling **Radiiant Software Labs** — more microservices, more clients
+- Learning advanced cloud architecture and Flutter for mobile
+- Exploring deep learning integrations for African market applications
+- Open to freelance, consulting, and serious collaboration
 
 ---
 
 <div align="center">
-  
-### 💭 "Building technology that solves real problems for real people."
 
-![Profile Views](https://komarev.com/ghpvc/?username=mckenzie-81&color=brightgreen&style=flat-square)
+*"Every system I build is a bet that good engineering can change someone's day."*
 
-**🌍 Focused on creating impact across Africa and beyond**
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/Let's_Connect-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/richard-bright-asiedu-bentum-3186a1344/)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:000000&height=80&section=footer" width="100%"/>
 
 </div>
