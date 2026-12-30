@@ -4,7 +4,7 @@
 
 # Richard Bright Asiedu-Bentum
 
-**Software Developer · Designer · Entrepreneur**
+**Software Engineer · Designer · Entrepreneur**
 
 *Building technology that moves Africa forward.*
 
@@ -24,7 +24,7 @@
 
 ## About
 
-Level 300 IT student at the **University of Ghana** and founder of **[Radiiant Software Labs](https://radiiantsoftwarelabs.com)** — a SaaS company building tools for African businesses.
+Level 400 IT student at the **University of Ghana** and founder of **[Radiiant Software Labs](https://radiiantsoftwarelabs.com)** — a SaaS company building tools for African businesses.
 
 I work across the full stack: backend APIs, microservices, AI integrations, and clean interfaces. I care deeply about things that work, things that scale, and things that actually matter to the people using them.
 
