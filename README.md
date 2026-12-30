@@ -28,7 +28,18 @@ Final year IT student at the **University of Ghana**, graduating August 2027, an
 
 I work across the full stack: web and mobile apps, backend APIs, AI integrations, and clean interfaces. I care about things that work, things that scale, and things that matter to the people using them.
 
-**Open to** new grad and junior roles from September 2027, and remote work before then.
+---
+
+## Experience
+
+**Radiiant Software Labs** · Founder and Lead Engineer · *May 2024 to present*  
+Software company building products directly with clients. I lead projects from design to delivery, and stay on after launch to make changes with the people using them.
+
+**MTN Ghana** · Intern, Enterprise Business · *March to May 2025*  
+Worked with a team to bring client spreadsheets into one data standard for a new system. Also built and demoed a prototype staff paging tool with voice message replies.
+
+**69th UGSRC, University of Ghana** · Head of IT and Innovation · *November 2026 to present*  
+Student government role covering IT and innovation.
 
 ---
 
@@ -114,8 +125,6 @@ A game about ordinary life in Accra: one studio room, a kettle, and a friend who
 
 ## Currently
 
-- Building with clients at **Radiiant Software Labs**
-- Head of IT and Innovation, 69th UGSRC, University of Ghana
 - Final year project: a VR system for public speaking anxiety, in Unity, as a team of two
 - Learning Unity by making Trapeezium
 
