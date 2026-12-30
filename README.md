@@ -11,7 +11,7 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/richard-bright-asiedu-bentum-3186a1344/)
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mckenzie-81)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:richardbrightasiedu@gmail.com)
 [![Radiiant](https://img.shields.io/badge/Radiiant_Labs-000000?style=for-the-badge&logo=safari&logoColor=white)](https://radiiantsoftwarelabs.com)
 
 <br/>
@@ -24,11 +24,77 @@
 
 ## About
 
-Level 400 IT student at the **University of Ghana** and founder of **[Radiiant Software Labs](https://radiiantsoftwarelabs.com)** — a SaaS company building tools for African businesses.
+Final year IT student at the **University of Ghana**, graduating August 2027, and founder of **[Radiiant Software Labs](https://radiiantsoftwarelabs.com)**, where I build software directly with clients.
 
-I work across the full stack: backend APIs, microservices, AI integrations, and clean interfaces. I care deeply about things that work, things that scale, and things that actually matter to the people using them.
+I work across the full stack: web and mobile apps, backend APIs, AI integrations, and clean interfaces. I care about things that work, things that scale, and things that matter to the people using them.
 
-Currently building **Zaya** — a voice AI facilitator powered by Deepgram and Twilio — alongside invoicing systems, CRM modules, and onboarding tools for SMBs across Africa.
+**Open to** new grad and junior roles from September 2027, and remote work before then.
+
+---
+
+## Selected Work
+
+**Facility booking platform** · client work · `Next.js`  
+Built alone for a University of Ghana hostel. It replaced booking in person and took over 300 bookings in its first month.
+
+**Cend, ride-hailing platform** · client work · `React Native` `Next.js`  
+Led a team of about eight. I designed the architecture, built the rider and driver apps, and worked on the admin dashboard. Delivered in seven months.
+
+**E-voting prototype** · `Go` `PostgreSQL` `Next.js`  
+Keeps separate hash logs in the database and on disk, and flags any mismatch between them.
+
+**Zaya, voice support agent** · demo · `Twilio` `OpenAI Whisper` `Deepgram`  
+Callers rang a phone number and talked to it. It could create bookings, open tickets, and forward calls.
+
+**Client work** · ROC International · Softron · Buddies Inn · invoicing and CRM tools
+
+---
+
+## Building for Fun
+
+**[Trapeezium](https://github.com/mckenzie-81/trapeezium)** · in progress · `Unity` `C#`  
+A game about ordinary life in Accra: one studio room, a kettle, and a friend who turns up at the door.
+
+<a href="https://github.com/mckenzie-81/trapeezium"><img src="https://raw.githubusercontent.com/mckenzie-81/trapeezium/main/media/room-dusk.jpg" alt="Trapeezium: Kay at his desk at dusk" width="100%"/></a>
+
+---
+
+## Stack
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-000?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-000?style=flat-square&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-000?style=flat-square&logo=go&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-000?style=flat-square)
+![C++](https://img.shields.io/badge/C++-000?style=flat-square&logo=cplusplus&logoColor=white)
+
+**Frameworks**
+
+![React](https://img.shields.io/badge/React-000?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-000?style=flat-square&logo=react&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-000?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-000?style=flat-square&logo=django&logoColor=white)
+
+**Data and Cloud**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=flat-square&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-000?style=flat-square&logo=firebase&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-000?style=flat-square&logo=googlecloud&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-000?style=flat-square&logo=cloudflare&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-000?style=flat-square&logo=docker&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-000?style=flat-square&logo=git&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-000?style=flat-square&logo=claude&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-000?style=flat-square&logo=vitest&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-000?style=flat-square&logo=figma&logoColor=white)
+![Twilio](https://img.shields.io/badge/Twilio-000?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-000?style=flat-square&logo=postman&logoColor=white)
 
 ---
 
@@ -36,13 +102,7 @@ Currently building **Zaya** — a voice AI facilitator powered by Deepgram and T
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=mckenzie-81&theme=dark&hide_border=true&background=00000000&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=888888&dates=888888&stroke=1a1a1a)](https://git.io/streak-stats)
-
-<br/>
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mckenzie-81&show_icons=true&theme=dark&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=888888&icon_color=ffffff&count_private=true&include_all_commits=true)](https://github.com/mckenzie-81)
-&nbsp;
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mckenzie-81&layout=compact&theme=dark&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=888888)](https://github.com/mckenzie-81)
+[![GitHub Streak](https://streak-stats.demolab.com?user=mckenzie-81&theme=dark&hide_border=true&background=000000&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=888888&dates=888888&stroke=1a1a1a)](https://github.com/mckenzie-81)
 
 <br/>
 
@@ -52,66 +112,12 @@ Currently building **Zaya** — a voice AI facilitator powered by Deepgram and T
 
 ---
 
-## Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-000?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-000?style=flat-square&logo=javascript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-000?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-000?style=flat-square&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML-000?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS-000?style=flat-square&logo=css3&logoColor=white)
-
-**Frameworks**
-
-![React](https://img.shields.io/badge/React-000?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-000?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-000?style=flat-square&logo=fastapi&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-000?style=flat-square&logo=flutter&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-000?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-000?style=flat-square&logo=figma&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-000?style=flat-square&logo=firebase&logoColor=white)
-![Twilio](https://img.shields.io/badge/Twilio-000?style=flat-square&logo=twilio&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-000?style=flat-square&logo=postman&logoColor=white)
-![Webflow](https://img.shields.io/badge/Webflow-000?style=flat-square&logo=webflow&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-000?style=flat-square&logo=mysql&logoColor=white)
-
----
-
-## Selected Work
-
-**[Radiiant Software Labs](https://radiiantsoftwarelabs.com)**
-Microservices platform for African SMBs — authentication, invoicing, SMS gateway, POS integrations, CRM, and onboarding automation.
-
-**[Zaya AI](https://github.com/mckenzie-81/radiiant)**
-Voice AI facilitator. Deepgram for transcription, Twilio for telephony, built for real customer interaction workflows.
-
-**[Cend Rider](https://github.com/mckenzie-81/cend-rider)**
-Ride-hailing workflow prototype with real-time tracking and booking.
-
-**[Course Allocation System](https://github.com/mckenzie-81/course-allocation-system)**
-Java-based academic scheduling and automated course allocation.
-
-**[Pentagon WiFi Connect](https://github.com/mckenzie-81/pentagonwifi-connect)**
-TypeScript utility for network authentication and automated WiFi management.
-
-**Client Work**
-ROC International · Softron · Buddies Inn · various invoicing and CRM tools.
-
----
-
 ## Currently
 
-- Scaling **Radiiant Software Labs** — more microservices, more clients
-- Learning advanced cloud architecture and Flutter for mobile
-- Exploring deep learning integrations for African market applications
-- Open to freelance, consulting, and serious collaboration
+- Building with clients at **Radiiant Software Labs**
+- Head of IT and Innovation, 69th UGSRC, University of Ghana
+- Final year project: a VR system for public speaking anxiety, in Unity, as a team of two
+- Learning Unity by making Trapeezium
 
 ---
 
